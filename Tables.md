@@ -36,7 +36,7 @@ All you need for this is to create a component (e.g. named searchresults-oss) li
 
 First a search is made (here for all pages with tag _special_software) and then the table is output, where for each row the values of the current result item, i.e. the fields of the result page are used. Of you can only do this, if you have these fields, by using either the **I18N Custom Fields** plugin or the **I18N Special Pages** plugin.
 
-Then - using the **DynPages **plugin - you can embed this table in your page like this:
+Then - using the **DynPages** plugin - you can embed this table in your page like this:
 
 `{% searchresults-oss %}`
 
